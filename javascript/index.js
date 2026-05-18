@@ -7,3 +7,11 @@ btnJs.addEventListener("click", (event) => {
   console.log("Delete this and write your own code here!!");
   alert("You clicked the button!!");
 });
+
+//  adding the typewriter effect to the id typewriter
+
+
+new Typewriter("#typewriter", {
+  strings: ["Programming with style"],
+  autoStart: true,
+});
